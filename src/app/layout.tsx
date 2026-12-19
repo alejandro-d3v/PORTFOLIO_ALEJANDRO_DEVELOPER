@@ -30,7 +30,7 @@ export default function RootLayout({
         <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
         <link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
         <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
-        <meta name="apple-mobile-web-app-title" content="Alejandro" />
+        <meta name="apple-mobile-web-app-title" content="alejandrocarvajal.dev" />
         <link rel="manifest" href="/assets/favicon/site.webmanifest" />
       </head>
 
