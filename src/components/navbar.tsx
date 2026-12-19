@@ -26,7 +26,7 @@ const Navbar = () => {
       <div className="flex items-center gap-4">
         {/* CV mobile */}
         <Link 
-          href="https://bucket-alejandro-dev.s3.us-east-1.amazonaws.com/static/cv_alejandro_carvajal.docx.pdf"
+          href="https://bucket-alejandro-dev.s3.us-east-1.amazonaws.com/static/Alejandro_Carvajal_CV.pdf"
           target="_blank"
           className="md:hidden"
         >
@@ -56,7 +56,7 @@ const Navbar = () => {
           <Link href="/">Contacto</Link>
 
           <Link 
-            href="https://bucket-alejandro-dev.s3.us-east-1.amazonaws.com/static/cv_alejandro_carvajal.docx.pdf"
+            href="https://bucket-alejandro-dev.s3.us-east-1.amazonaws.com/static/Alejandro_Carvajal_CV.pdf"
             target="_blank"
           >
             <button className="bg-primary-500 text-white px-4 py-2 rounded-md">

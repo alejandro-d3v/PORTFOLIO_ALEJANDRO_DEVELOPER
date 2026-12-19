@@ -1,6 +1,6 @@
 {
-  "name": "Alejandro Dev",
-  "short_name": "Alejandro",
+  "name": "alejandrocarvajal.dev",
+  "short_name": "A|D.dev",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#2c2c2c",
-  "background_color": "#2c2c2c",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
   "display": "standalone"
 }
