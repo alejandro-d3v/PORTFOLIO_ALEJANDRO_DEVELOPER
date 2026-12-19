@@ -15,10 +15,10 @@ export default function Hero() {
       <div className="flex flex-col justify-center text-center lg:text-left">
         <h3 className="text-4xl md:text-5xl text-white">Hola, soy</h3>
         <h1 className="text-5xl md:text-7xl font-bold text-primary-500">Alejandro Carvajal</h1>
-        <h3 className="text-3xl md:text-5xl text-white">Desarrollador Front-End</h3>
+        <h3 className="text-3xl md:text-5xl text-white">Desarrollador Web</h3>
 
         <p className="text-center lg:text-left text-xl text-white my-10">
-          Tengo 3 años de experiencia en el desarrollo de aplicaciones web interactivas y optimizadas, trabajando con tecnologías modernas.
+          +4 años en frontend y APIs REST escalables, de interfaz a despliegue.
         </p>
 
         <div className="flex flex-row gap-4 justify-center lg:justify-start">
