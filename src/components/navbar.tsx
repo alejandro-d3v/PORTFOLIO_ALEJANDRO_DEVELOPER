@@ -28,7 +28,7 @@ const Navbar = () => {
       <div className="flex items-center gap-4">
         {/* CV mobile */}
         <Link 
-          href="https://bucket-alejandro-dev.s3.us-east-1.amazonaws.com/static/Alejandro_Carvajal_CV.pdf"
+          href={withBasePath("/assets/cv/Alejandro_Carvajal_CV.pdf")}
           target="_blank"
           className="md:hidden"
         >
