@@ -3,13 +3,15 @@
 import Link from "next/link";
 import Image from "next/image";
 
+import { withBasePath } from "@/lib/base-path";
+
 import IconApp from '@/components/icon-app';
 
 export default function Hero() {
   return (
     <div className="lg:flex justify-between items-center h-screen bg-secondary-500 px-6 md:px-32 lg:px-60 gap-[3.75rem]">
       <div className="flex lg:hidden items-center justify-center py-6">
-        <Image src="/assets/imgs/profile.webp" alt="Hero" width={100} height={100} className="md:w-40" />
+        <Image src={withBasePath("/assets/imgs/profile.webp")} alt="Hero" width={100} height={100} className="md:w-40" />
       </div>
 
       <div className="flex flex-col justify-center text-center lg:text-left">

@@ -5,6 +5,8 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
+import { withBasePath } from "@/lib/base-path";
+
 import MobileMenu from "./mobile-menu";
 import IconApp from "./icon-app";
 
@@ -16,7 +18,7 @@ const Navbar = () => {
   return (
     <nav className="flex justify-between items-center py-4 px-4 md:px-16 bg-secondary-300 text-white">
       <Image
-        src="/assets/logo-150x50.svg"
+        src={withBasePath("/assets/logo-150x50.svg")}
         alt="Logo"
         width={150}
         height={100}
