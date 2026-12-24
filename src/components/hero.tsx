@@ -43,7 +43,7 @@ export default function Hero() {
       </div>
 
       <div className="hidden lg:flex flex-col items-center justify-center">
-        <Image src="/assets/imgs/profile.webp" alt="Hero" width={600} height={600} />
+        <Image src={withBasePath("/assets/imgs/profile.webp")} alt="Hero" width={600} height={600} />
       </div>
     </div>
   );
