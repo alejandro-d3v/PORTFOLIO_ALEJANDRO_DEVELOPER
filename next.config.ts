@@ -1,7 +1,4 @@
-// next.config.ts
 import type { NextConfig } from "next";
-
-const repoBasePath = "/PORTFOLIO_ALEJANDRO_DEVELOPER";
 
 const nextConfig: NextConfig = {
   output: "export",
@@ -9,8 +6,6 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: repoBasePath,
-  assetPrefix: `${repoBasePath}/`,
   webpack(config) {
     config.module.rules.push({
       test: /\.svg$/,
